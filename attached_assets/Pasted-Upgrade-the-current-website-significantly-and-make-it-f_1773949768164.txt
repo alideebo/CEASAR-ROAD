@@ -1,0 +1,128 @@
+Upgrade the current website significantly and make it feel more luxurious, visually rich, and brand-worthy.
+
+Do not rebuild the project from scratch.
+Do not change the tech stack.
+Keep the existing multi-page bilingual structure.
+Refine and elevate the current design.
+
+Main goal:
+The website should feel more premium, more polished, more animated, and more visually engaging without becoming flashy, cheap, or overcrowded.
+
+Global improvements:
+- Make the design more luxurious and visually memorable
+- Improve layout composition across all main pages
+- Improve section hierarchy and visual rhythm
+- Improve the premium feeling of the entire user experience
+- Remove any plain or generic feel
+- Make the site feel custom-designed, not template-like
+
+Navbar improvements:
+- Rebuild the navbar alignment so it feels properly centered and balanced within the page container
+- The navbar must not feel awkwardly placed or floating off-center
+- Improve spacing between logo area, navigation links, language switcher, and CTA
+- Make the navbar feel more refined, premium, and structurally correct
+- Improve mobile navbar behavior as well
+
+Homepage improvements:
+Enhance the homepage with more premium and trust-building sections.
+Add the following sections in a cohesive and elegant way:
+
+1. Testimonials / What Our Clients Say
+- Add a premium testimonials section
+- Use elegant testimonial cards
+- Keep the content believable and polished
+- Make the section visually rich and trust-oriented
+
+2. Statistics / Counters section
+Add a visually strong statistics section with animated counters such as:
+- Daily services provided
+- Happy clients
+- Travel support cases
+- Active branches or destinations served
+
+The counters should feel premium and animated in a subtle elegant way.
+
+3. Airline logos strip / trusted partners visual band
+- Add a horizontal logo strip or marquee-style section featuring airline-related placeholder logos or trusted travel partner style logos
+- It should feel elegant and high-end, not noisy
+- This section should reinforce trust and professionalism
+
+4. Improve the hero section
+- Make the hero more visually impressive
+- Add stronger composition, better depth, and more premium motion
+- Improve background treatment and CTA presentation
+- Make the hero feel like a high-end travel brand homepage
+
+5. Improve “Why Choose Us”
+- Make it more visually compelling
+- Improve icons/cards/layout
+- Add richer animation and stronger hierarchy
+
+Cards and component animation improvements:
+- Make all major cards feel more premium
+- Improve hover states with refined motion, depth, glow, lift, or layered transitions
+- Avoid cheap hover effects
+- Card motion should feel elegant, smooth, and high-end
+- Make service cards, branch cards, testimonial cards, and feature cards all feel more polished and intentional
+
+Background and motion improvements:
+- The website background currently feels too static
+- Add subtle animated background treatment across key pages
+- Use elegant moving gradients, glow layers, soft ambient motion, or abstract travel-inspired visual effects
+- Keep motion very subtle and premium
+- Do not create distracting or performance-heavy animation
+- The background should feel alive, not busy
+
+About Us page improvements:
+This page is important and should become much more visually engaging.
+
+Improve the About Us page so it feels like a true brand story page, not just a text page.
+
+Requirements:
+- Add at least one visually striking section that reflects the company identity and travel business
+- Improve the storytelling of the page
+- Add elegant motion that communicates professionalism, movement, travel, and trust
+- Include richer layouts, layered content blocks, and more dynamic visual composition
+- Make the page feel impressive and memorable
+- Add premium section transitions
+- Use animation in a way that supports the brand story
+
+Possible visual approaches for About Us:
+- timeline-style brand journey
+- layered mission/vision/value presentation
+- animated feature blocks
+- visual storytelling panels
+- a travel-inspired abstract showcase section
+- a premium company identity section with motion
+
+Footer improvements:
+- Make the footer richer and more premium
+- Improve layout hierarchy, spacing, and visual closure
+- Make the end of the page feel more intentional and elegant
+
+Animation refinement:
+- Increase sophistication of animations, not quantity
+- Keep motion subtle, refined, and premium
+- Improve stagger timing
+- Improve scroll reveal quality
+- Improve hover transitions
+- Improve section entrance transitions
+- Make the website feel more fluid and luxurious
+
+Design quality rules:
+- Do not make it overly flashy
+- Do not overcrowd the homepage
+- Do not use gimmicky animation
+- Do not use cheap glowing effects
+- Do not break responsiveness
+- Do not sacrifice elegance for movement
+- Everything must feel intentional, restrained, and high-end
+
+Responsive quality:
+- Keep everything highly responsive
+- Ensure new sections work beautifully on mobile, tablet, and desktop
+- Maintain clean spacing and strong readability
+
+Final instruction:
+Do a premium polish pass across the homepage, navbar, about page, cards, background, and footer.
+The final result should feel more luxurious, more animated, more custom, and more visually impressive than the current version.
