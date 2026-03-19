@@ -1,0 +1,15 @@
+packages:
+  "framer-motion": "For page transitions, scroll-triggered animations, and interactive hover states"
+
+images:
+  - path: "artifacts/caesar-road/public/images/hero-bg.png"
+    description: "Dark luxury travel and tourism hero background, elegant private jet or premium hotel vibe, deep night blue atmosphere with subtle warm gold lighting, blurred depth of field"
+    aspect_ratio: "16:9"
+  - path: "artifacts/caesar-road/public/images/about-bg.png"
+    description: "Premium abstract world map or luxury travel lifestyle shot in dark moody tones with subtle gold accents, sophisticated corporate feel"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using a React Context based i18n system for Arabic/English switching
+  - Toggling dir="rtl" on document.documentElement for native browser RTL layout support
+  - Applying logical Tailwind properties (e.g. ps-, pe-, text-start) for seamless bidirectional UI

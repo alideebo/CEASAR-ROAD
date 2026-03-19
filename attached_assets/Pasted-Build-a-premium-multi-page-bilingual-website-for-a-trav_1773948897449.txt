@@ -1,0 +1,274 @@
+Build a premium multi-page bilingual website for a travel and tourism company named:
+
+Arabic: طريق القيصر للسياحة والسفر
+English: Caesar Road Travel & Tourism
+
+This is a web-only project for browsers.
+Do NOT build an Android app.
+Do NOT use React Native, Expo, Flutter, Kotlin, or any mobile-native framework.
+Do NOT generate mobile app code.
+This must be a responsive website only.
+
+Tech stack:
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Framer Motion for animations
+
+Project type:
+- Informational company website
+- No database
+- No dashboard
+- No admin panel
+- No authentication
+- No booking engine
+- No backend complexity
+- No contact form
+- Contact should rely on WhatsApp, phone links, maps, and social media links
+
+Language requirements:
+- Fully bilingual: Arabic and English
+- Arabic must support proper RTL layout
+- English must support proper LTR layout
+- The language switch must feel clean and intentional
+- The layout, spacing, and navigation must adapt correctly between Arabic and English
+- Keep the translation structure clean and scalable
+
+Design direction:
+- Premium, elegant, modern, trustworthy
+- Dark luxury visual style
+- Clean corporate travel brand feel
+- Strong visual hierarchy
+- Spacious layout
+- Refined and restrained UI
+- Do not make it look like a cheap template
+- Do not make it flashy or overdesigned
+- Do not make it look like a mobile app
+- The website should feel solid, intentional, and professionally designed
+
+Brand colors:
+- Background: #2E314D
+- Section surfaces: #3A3F63
+- Primary text: #E8E8E8
+- Secondary text: #A6A9B8
+- CTA / Accent: #C2A96B
+
+Use these colors carefully:
+- The background should not feel flat
+- Add subtle depth using gradients, overlays, soft glows, or layered transitions
+- Section transitions should feel smooth and elegant
+- Create a clear visual sense of scrolling progression
+- The footer should feel like a proper ending to the page, not an afterthought
+
+Animation direction:
+- Use subtle, premium, performance-friendly motion
+- Use Framer Motion
+- Focus on fade, slight upward reveal, staggered entrances, soft hover lift, smooth transitions
+- No excessive motion
+- No bouncing, spinning, or distracting effects
+- No heavy parallax
+- Animations must support the premium feeling and never feel gimmicky
+- The website should feel alive, but not busy
+
+Responsive requirements:
+- Build mobile-first
+- Must be fully responsive on phone, tablet, laptop, and large desktop
+- Navigation must work cleanly on all breakpoints
+- Spacing and typography must remain balanced on smaller screens
+- Cards and sections must stack naturally on mobile
+- Footer must remain elegant and usable on mobile
+- Avoid cramped layouts
+
+Website structure:
+Create a multi-page site with these pages:
+
+1. Home
+2. Services
+3. About Us
+4. Branches
+5. Contact
+
+Navigation:
+- Include a clean responsive navbar
+- Include a language switcher
+- Include clear CTA buttons
+- Include mobile menu
+- Navbar should feel premium and polished
+
+Header / Navbar requirements:
+- Reserve a clear, elegant logo area in the navbar
+- The logo area must be designed intentionally even if the final logo asset is not added yet
+- Use a text-based placeholder or branded mark placeholder for now
+- Keep spacing balanced so the real logo can be inserted later without breaking the layout
+- The navbar must look complete even before the final logo is provided
+- Do not treat the company name as a random text element
+- Build the header so the placeholder can later be replaced easily with a real PNG or SVG logo
+- Make sure the logo area works well in both Arabic and English layouts
+- Ensure the logo scales properly across mobile, tablet, and desktop
+
+Page requirements:
+
+HOME PAGE
+Include:
+- A premium hero section with a strong travel-focused brand message
+- Two CTAs: primary for WhatsApp contact, secondary for exploring services
+- A short company introduction section
+- A services preview section
+- A “Why Choose Us” section focused on trust, reach, and service quality
+- A featured branches preview section for the three branches
+- A social presence preview section
+- A final CTA section before the footer
+- A premium footer
+
+SERVICES PAGE
+Include visually structured service cards or sections for:
+- Flight Bookings
+- Airline Tickets
+- Visa Services
+- Travel Consultation
+- Tourism & Travel Arrangements
+- Hotel Reservations only if appropriate as a placeholder section that can be easily removed later
+
+Each service should have:
+- Title
+- Short supporting description
+- Elegant icon or visual treatment
+- Optional CTA to contact via WhatsApp
+
+ABOUT US PAGE
+Include:
+- Company introduction
+- Mission
+- Vision
+- Values
+- A trust-building presentation of the brand
+- A section that reinforces the company presence across multiple branches
+
+BRANCHES PAGE
+This page is very important.
+Create a premium layout that highlights the company’s 3 branches clearly.
+
+Use this exact branch content:
+
+Branch 1 – Dubai
+Address:
+Al Barsha 1 – Al Bidayah Building – Office 302
+Map:
+https://maps.app.goo.gl/NzAPJUiPULQs8YUz8
+Working Hours:
+10:00 AM to 6:00 PM
+Closed on Sunday
+
+Branch 2 – Erbil
+Address:
+Bakhtiyari – Street 20 – Opposite Qassab Erbil
+Map:
+https://maps.app.goo.gl/v9wdBeigiUvSf4gbA
+Working Hours:
+10:00 AM to 8:00 PM
+Closed on Friday
+
+Branch 3 – Homs
+Address:
+Western Corniche – Next to Al Dablan Garden – Opposite Khairi Allah Broasted
+Map:
+https://maps.app.goo.gl/oyDdPQpz9wQf2BMG7
+Working Hours:
+8:00 AM to 4:00 PM
+Closed on Friday
+
+For each branch card or section include:
+- City name
+- Address
+- Working hours
+- Map link button
+- Placeholder buttons for WhatsApp and phone
+- Branch-specific social links where available
+
+CONTACT PAGE
+This page should NOT include a contact form.
+Instead, it should focus on direct communication and branch selection.
+Include:
+- A strong contact heading
+- WhatsApp-first communication design
+- Phone contact placeholders
+- Branch quick contact blocks
+- Social media links
+- Map links
+- Working hours
+- A clean and practical layout
+
+Social links:
+Include a structured social media section using these links.
+
+Instagram:
+Homs:
+https://www.instagram.com/caesar_road_travel?igsh=MWxwbjBneWRlMzk5dA==
+Dubai:
+https://www.instagram.com/caesar_road_uae?igsh=cmFndmQ1MDEyMjli
+Erbil:
+https://www.instagram.com/caesar_road_erbil?igsh=d2t1YzhxdjlxaHdu
+
+Facebook:
+Homs:
+https://www.facebook.com/Caesarroad22?mibextid=ZbWKwL
+Erbil:
+https://facebook.com/share/Z3YXGuedmL9Effyd/?mibextid=qi2Omg
+Dubai:
+https://www.facebook.com/profile.php?id=61550938273732&mibextid=ZbWKwL
+
+YouTube:
+https://youtube.com/@Caesar.road.travel?si=prhqNMC4RHN1rN_f
+
+TikTok:
+https://www.tiktok.com/@caesar.road2
+
+Instagram Channel:
+https://www.instagram.com/channel/AbaGAl5SiH8ZYZpC/
+
+LinkedIn:
+https://www.linkedin.com/company/caesar-road-travel-and-tourism/
+
+Footer requirements:
+Create a large, elegant, high-quality footer.
+It should feel premium and complete.
+Include:
+- Company name
+- Short company description
+- Navigation links
+- Services links
+- Branch summary
+- Social media links
+- Contact placeholders
+- Copyright area
+- Strong visual ending with proper spacing and hierarchy
+
+Code requirements:
+- Use clean and maintainable TypeScript
+- Use reusable components
+- Use a scalable folder structure
+- Keep styling consistent
+- Avoid duplicated code
+- Use a shared section wrapper or design system approach
+- Use consistent spacing, border radius, card styles, shadows, and motion patterns
+- Keep the code easy to edit later
+- Do not hardcode messy repeated patterns when reusable data structures can be used
+- Organize all content cleanly so phone numbers and WhatsApp links can be added later easily
+
+Important implementation note:
+- Use placeholder phone and WhatsApp values in a centralized config/data structure so they can be replaced later easily
+- Use placeholder logo handling in a centralized and reusable way so the final logo can be inserted later without refactoring the navbar
+
+Image and media direction:
+- Use elegant travel-related placeholder imagery only where it improves the premium feel
+- Do not overload the site with too many images
+- Prefer a refined balance of imagery, gradients, texture, and spacing
+- Background visuals should feel subtle and high-end
+- Avoid generic stock-template composition
+
+Before generating the final code:
+1. First describe the architecture and folder structure
+2. Then generate the core layout and shared components
+3. Then build all pages
+4. Then ensure the design is responsive and visually consistent
+5. Then review the output and remove anything that feels generic, cheap, or overcomplicated
