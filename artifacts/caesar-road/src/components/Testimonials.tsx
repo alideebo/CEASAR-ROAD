@@ -8,8 +8,8 @@ export function Testimonials() {
   const { t } = useLanguage();
 
   return (
-    <section className="py-24 bg-background relative section-gradient-top overflow-hidden">
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] pointer-events-none"></div>
+    <section className="on-warm py-24 relative overflow-hidden">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/8 rounded-full blur-[120px] pointer-events-none"></div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <FadeInSection className="text-center mb-16">
@@ -21,8 +21,8 @@ export function Testimonials() {
           {t.testimonials.items.map((item, index) => (
             <FadeInSection key={index} delay={index * 0.1} className="h-full">
               <motion.div 
-                whileHover={{ y: -6, boxShadow: "0 20px 60px rgba(0,0,0,0.3)" }}
-                className="glass-card p-8 rounded-2xl h-full flex flex-col relative before:absolute before:top-0 before:left-0 before:right-0 before:h-1 before:bg-gradient-to-r before:from-primary/0 before:via-primary/50 before:to-primary/0 before:opacity-0 hover:before:opacity-100 before:transition-opacity overflow-hidden"
+                whileHover={{ y: -6, boxShadow: "0 20px 60px rgba(30,33,64,0.13), 0 0 0 1px rgba(194,169,107,0.25)" }}
+                className="bg-card border border-border p-8 rounded-2xl h-full flex flex-col relative before:absolute before:top-0 before:left-0 before:right-0 before:h-1 before:bg-gradient-to-r before:from-primary/0 before:via-primary/50 before:to-primary/0 before:opacity-0 hover:before:opacity-100 before:transition-opacity overflow-hidden shadow-sm"
               >
                 <div className="flex gap-1 mb-6">
                   {[...Array(5)].map((_, i) => (

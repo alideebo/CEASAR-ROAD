@@ -8,7 +8,7 @@ export default function Branches() {
   const { t, lang } = useLanguage();
 
   return (
-    <div className="w-full pt-28 pb-24 bg-background min-h-screen">
+    <div className="w-full pt-28 pb-24 on-light min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <FadeInSection className="mb-16 text-center max-w-3xl mx-auto">

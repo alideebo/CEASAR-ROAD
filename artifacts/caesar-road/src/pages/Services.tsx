@@ -18,7 +18,7 @@ export default function Services() {
   };
 
   return (
-    <div className="w-full pt-28 pb-24 bg-background min-h-screen">
+    <div className="w-full pt-28 pb-24 on-light min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <FadeInSection className="mb-16 text-center max-w-3xl mx-auto">
@@ -35,7 +35,7 @@ export default function Services() {
             const Icon = icons[service.id as keyof typeof icons] || Plane;
             return (
               <FadeInSection key={service.id} delay={index * 0.1}>
-                <div className="glass-card h-full rounded-3xl p-8 flex flex-col group hover:-translate-y-2 transition-all duration-300">
+                <div className="bg-card border border-border shadow-sm h-full rounded-3xl p-8 flex flex-col group hover:-translate-y-2 transition-all duration-300 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5">
                   <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-primary group-hover:text-primary-foreground transition-colors text-primary">
                     <Icon className="w-8 h-8" />
                   </div>

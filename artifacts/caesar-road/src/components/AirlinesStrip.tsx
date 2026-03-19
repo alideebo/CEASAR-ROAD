@@ -21,7 +21,7 @@ export function AirlinesStrip() {
   const displayAirlines = [...airlines, ...airlines, ...airlines];
 
   return (
-    <section className="py-16 bg-background border-y border-border/30 overflow-hidden">
+    <section className="on-light py-16 border-y border-border overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 text-center">
         <h3 className="text-sm font-bold tracking-widest text-muted-foreground uppercase">
           {t.airlines.title}

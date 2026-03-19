@@ -79,7 +79,7 @@ export default function Home() {
       </section>
 
       {/* INTRO SECTION */}
-      <section className="py-24 bg-background relative overflow-hidden section-gradient-top">
+      <section className="on-light py-24 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
         <div className="max-w-4xl mx-auto px-4 text-center relative z-10">
           <FadeInSection direction="scale">
@@ -100,7 +100,7 @@ export default function Home() {
       <StatsCounter />
 
       {/* SERVICES PREVIEW */}
-      <section className="py-24 bg-secondary/20 relative">
+      <section className="py-24 bg-background relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
             <FadeInSection>
@@ -138,7 +138,7 @@ export default function Home() {
       </section>
 
       {/* WHY CHOOSE US */}
-      <section className="py-24 bg-background section-gradient-top">
+      <section className="on-light py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeInSection className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground">{t.whyUs.title}</h2>

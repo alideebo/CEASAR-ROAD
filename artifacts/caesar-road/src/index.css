@@ -172,6 +172,67 @@
   z-index: 10;
 }
 
+/* ================================================================
+   LIGHT SECTION SYSTEM
+   Override CSS vars locally so ALL existing Tailwind classes
+   (text-foreground, bg-card, border-border, etc.) adapt automatically
+   inside .on-light / .on-warm containers. No need to change text classes.
+   ================================================================ */
+
+.on-light {
+  --background: 220 22% 96%;
+  --foreground: 233 40% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 233 40% 14%;
+  --card-border: 233 15% 87%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 233 40% 14%;
+  --secondary: 233 18% 91%;
+  --secondary-foreground: 233 35% 18%;
+  --muted: 233 15% 90%;
+  --muted-foreground: 233 20% 42%;
+  --border: 233 15% 86%;
+  --input: 233 15% 86%;
+  background-color: hsl(220, 22%, 96%);
+}
+
+.on-warm {
+  --background: 38 30% 95%;
+  --foreground: 233 40% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 233 40% 14%;
+  --card-border: 38 22% 83%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 233 40% 14%;
+  --secondary: 38 25% 91%;
+  --secondary-foreground: 233 35% 18%;
+  --muted: 38 18% 90%;
+  --muted-foreground: 233 20% 42%;
+  --border: 38 20% 84%;
+  --input: 38 20% 84%;
+  background-color: hsl(38, 30%, 95%);
+}
+
+/* Card shadow upgrade for light surfaces */
+.on-light .bg-card,
+.on-warm .bg-card {
+  box-shadow: 0 2px 16px rgba(30, 33, 64, 0.06);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.on-light .bg-card:hover,
+.on-warm .bg-card:hover {
+  box-shadow: 0 8px 40px rgba(30, 33, 64, 0.11), 0 0 0 1px rgba(194, 169, 107, 0.22);
+}
+
+/* Primary gold accent text stays vibrant on light backgrounds */
+.on-light .text-primary,
+.on-warm .text-primary {
+  color: hsl(38, 52%, 42%);
+}
+
+/* Gradient masks that reference --background will auto-update via CSS vars */
+
 body {
   position: relative;
 }

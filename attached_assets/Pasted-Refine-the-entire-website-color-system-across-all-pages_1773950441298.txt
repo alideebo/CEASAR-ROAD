@@ -1,0 +1,53 @@
+Refine the entire website color system across all pages.
+
+The current dark navy palette is too dominant across the website and makes the overall experience feel too heavy, too dense, and visually over-dark.
+
+Keep the same premium travel brand identity, but rebalance the colors across the full website so it feels more elegant, breathable, and visually layered.
+
+Important:
+It is completely acceptable to introduce white, off-white, soft light surfaces, lighter overlays, or brighter contrast areas where needed.
+The site does NOT need to remain heavily dark everywhere.
+The goal is not to make it bright and generic, but to make it more balanced, premium, and refined across the full experience.
+
+Apply this refinement across the entire website, including:
+- Home page
+- Services page
+- About Us page
+- Branches page
+- Contact page
+- Navbar
+- Cards
+- Footer
+- All sections and visual surfaces
+
+Goals:
+- Keep navy as a core brand color, but reduce its overuse
+- Create a more premium color balance across the whole site
+- Make the website feel lighter, cleaner, and more breathable
+- Introduce stronger contrast between backgrounds, sections, cards, and footer
+- Avoid making the full site feel like one continuous dark navy block
+- Improve depth, hierarchy, and visual separation
+
+Instructions:
+- Keep the brand palette and overall luxury direction
+- Reduce the dominance of dark navy across all pages
+- Introduce more variety in section backgrounds and surface tones
+- Allow some sections, cards, inner panels, or content areas to use lighter or softer tones where appropriate
+- Use white, off-white, soft gray, blue-gray, slate, muted neutral, or lightly tinted surfaces when they improve elegance and contrast
+- Use subtle gradients, overlays, glassy layers, or tonal transitions to create more visual breathing room
+- Make cards stand out more clearly from the sections they sit on
+- Improve readability and visual hierarchy through better tonal contrast
+- Let the footer stay richer and deeper, but make the rest of the site more balanced before reaching it
+- Preserve the premium look while removing the overly dark, enclosed feeling
+
+Design quality rules:
+- Do not turn the website into a bright generic corporate site
+- Do not remove the premium dark-luxury direction
+- Do not break the brand identity
+- Do not use random colors
+- Do not flatten the site visually
+- Do not make every section the same tone
+- Keep the result elegant, layered, and high-end
+
+Final result:
+The website should feel more refined, more breathable, more premium, and more visually balanced across the entire experience, while still keeping the original brand character.
